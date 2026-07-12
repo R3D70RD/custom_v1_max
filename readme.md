@@ -1,36 +1,21 @@
-# Quantum Mechanical Keyboard Firmware
+# Keychron V1 Max - Custom QMK Fork
+This repository is a specialized fork of the official Keychron QMK firmware, engineered exclusively for the Keychron V1 Max mechanical keyboard.
 
-[![Current Version](https://img.shields.io/github/tag/qmk/qmk_firmware.svg)](https://github.com/qmk/qmk_firmware/tags)
-[![Discord](https://img.shields.io/discord/440868230475677696.svg)](https://discord.gg/Uq7gcHh)
-[![Docs Status](https://img.shields.io/badge/docs-ready-orange.svg)](https://docs.qmk.fm)
-[![GitHub contributors](https://img.shields.io/github/contributors/qmk/qmk_firmware.svg)](https://github.com/qmk/qmk_firmware/pulse/monthly)
-[![GitHub forks](https://img.shields.io/github/forks/qmk/qmk_firmware.svg?style=social&label=Fork)](https://github.com/qmk/qmk_firmware/)
+The primary objective of this fork is to push the boundaries of the board's per-key RGB lighting and add advanced custom functionalities that are currently missing from the upstream repositories, all while maintaining synchronization with Keychron's official updates.
 
-This is a keyboard firmware based on the [tmk\_keyboard firmware](https://github.com/tmk/tmk_keyboard) with some useful features for Atmel AVR and ARM controllers, and more specifically, the [OLKB product line](https://olkb.com), the [ErgoDox EZ](https://ergodox-ez.com) keyboard, and the Clueboard product line.
+## 🌟 Core Objectives
+Advanced Animation Engine: Developing a robust collection of brand-new, complex dynamic RGB animations and lighting profiles designed specifically to leverage the V1 Max's layout.
 
-## Documentation
+Extended Functionality: Implementing custom quality-of-life features, and layer behaviors not found in the standard official QMK releases.
 
-* [See the official documentation on docs.qmk.fm](https://docs.qmk.fm)
+Laser-Focused Scope: Optimized and maintained strictly for the V1 Max hardware configuration to ensure maximum stability and performance without bloat.
 
-The docs are powered by [Docsify](https://docsify.js.org/) and hosted on [GitHub](/docs/). They are also viewable offline; see [Previewing the Documentation](https://docs.qmk.fm/#/contributing?id=previewing-the-documentation) for more details.
+Upstream Synchronization: Actively tracking the keychron/qmk_firmware repository to regularly pull in official core updates, bug fixes, and wireless/hardware-level improvements.
 
-You can request changes by making a fork and opening a [pull request](https://github.com/qmk/qmk_firmware/pulls), or by clicking the "Edit this page" link at the bottom of any page.
+## 🛠️ Getting Started
+To build the firmware for this specific layout, ensure your local QMK environment is set up and run:
 
-## Supported Keyboards
+Bash
+qmk compile -kb keychron/v1_max/ansi/knob -km custom_animations
 
-* [Planck](/keyboards/planck/)
-* [Preonic](/keyboards/preonic/)
-* [ErgoDox EZ](/keyboards/ergodox_ez/)
-* [Clueboard](/keyboards/clueboard/)
-* [Cluepad](/keyboards/clueboard/17/)
-* [Atreus](/keyboards/atreus/)
-
-The project also includes community support for [lots of other keyboards](/keyboards/).
-
-## Maintainers
-
-QMK is developed and maintained by Jack Humbert of OLKB with contributions from the community, and of course, [Hasu](https://github.com/tmk). The OLKB product firmwares are maintained by [Jack Humbert](https://github.com/jackhumbert), the Ergodox EZ by [ZSA Technology Labs](https://github.com/zsa), the Clueboard by [Zach White](https://github.com/skullydazed), and the Atreus by [Phil Hagelberg](https://github.com/technomancy).
-
-## Official Website
-
-[qmk.fm](https://qmk.fm) is the official website of QMK, where you can find links to this page, the documentation, and the keyboards supported by QMK.
+(Adjust the layout/variant subfolder name if you are using the ISO or non-knob versions)
