@@ -10,21 +10,47 @@
     },
     "features": {
         "bootmagic": true,
-        "extrakey" : true,
-        "mousekey" : true,
-        "dip_switch" : true,
-        "nkro" : true,
+        "extrakey": true,
+        "mousekey": true,
+        "dip_switch": true,
+        "nkro": true,
         "rgb_matrix": true,
-        "raw" : true,
-        "send_string" : true
+        "raw": true,
+        "send_string": true
     },
     "matrix_pins": {
-        "cols": ["C6", "C7", "C8", "A14", "A15", "C10", "C11", "C13", "C14", "C15", "C0", "C1", "C2", "C3", "A0", "A1"],
-        "rows": ["C12", "D2", "B3", "B4", "B5", "B6"]
+        "cols": [
+            "C6",
+            "C7",
+            "C8",
+            "A14",
+            "A15",
+            "C10",
+            "C11",
+            "C13",
+            "C14",
+            "C15",
+            "C0",
+            "C1",
+            "C2",
+            "C3",
+            "A0",
+            "A1"
+        ],
+        "rows": [
+            "C12",
+            "D2",
+            "B3",
+            "B4",
+            "B5",
+            "B6"
+        ]
     },
     "diode_direction": "ROW2COL",
-    "dip_switch" :{
-        "pins": ["A3"]
+    "dip_switch": {
+        "pins": [
+            "A3"
+        ]
     },
     "rgb_matrix": {
         "driver": "snled27351_spi",
@@ -50,7 +76,21 @@
             "solid_reactive_simple": true,
             "solid_splash": true,
             "splash": true,
-            "typing_heatmap": true
+            "typing_heatmap": true,
+            "band_pinwheel_val": true,
+            "band_sat": true,
+            "flower_blooming": true,
+            "gradient_left_right": true,
+            "gradient_up_down": true,
+            "hue_breathing": true,
+            "hue_pendulum": true,
+            "hue_wave": true,
+            "pixel_flow": true,
+            "pixel_fractal": true,
+            "solid_reactive": true,
+            "solid_reactive_cross": true,
+            "riverflow": true,
+            "starlight": true
         }
     },
     "eeprom": {
