@@ -26,7 +26,7 @@ static bool PIXEL_FRACTAL(effect_params_t* params) {
     }
 
     if (params->init) {
-        rgb_matrix_region_set_color_all(params->region 0, 0, 0);
+        rgb_matrix_region_set_color_all(params->region, 0, 0, 0);
     }
 
     RGB_MATRIX_USE_LIMITS(led_min, led_max);
